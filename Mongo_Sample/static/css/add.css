@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: radial-gradient(circle at top, #f7e8f0, #e6d9f2, #d9e6f2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Playfair Display', serif;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.88);
+    padding: 45px 65px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 
+        0 12px 35px rgba(174, 148, 199, 0.35),
+        inset 0 0 22px rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(220, 200, 240, 0.6);
+    width: 380px;
+}
+
+.container h1 {
+    font-family: 'Sacramento', cursive;
+    font-size: 38px;
+    color: #6b4f8a;
+}
+
+.container p {
+    color: #8a6fa5;
+    font-size: 14px;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 22px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #6b4f8a;
+    font-size: 14px;
+}
+
+/* 🌸 FIXED FAIRY INPUT STYLE */
+.input-group input {
+    width: 100%;
+    padding: 12px 18px;
+    border-radius: 25px;
+    border: 1.5px solid #e3cfee;
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.95),
+        rgba(248, 240, 255, 0.9)
+    );
+    font-size: 15px;
+    color: #6b4f8a;
+    box-shadow:
+        inset 0 3px 6px rgba(255, 255, 255, 0.8),
+        0 4px 10px rgba(184, 140, 217, 0.25);
+    outline: none;
+    transition: all 0.35s ease;
+}
+
+.input-group input::placeholder {
+    color: #c2a8d6;
+    font-style: italic;
+}
+
+.input-group input:focus {
+    border-color: #c49adf;
+    box-shadow:
+        0 0 14px rgba(196, 154, 223, 0.45),
+        inset 0 3px 6px rgba(255, 255, 255, 0.9);
+}
+
+.btn {
+    margin-top: 10px;
+    padding: 12px 40px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    color: #fff;
+    background: linear-gradient(145deg, #f3c1d9, #e49fc4);
+}

@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fairy List</title>
+
+    <!-- Fairy Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Sacramento&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{% static 'css/list.css' %}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Fairy List</h1>
+        <p>Little souls we have collected ✦</p>
+
+        <div class="card-grid">
+            {% for p in person %}
+            <div class="card">
+                <h2>{{p.name}}</h2>
+                <span>Age: {{p.age}}</span>
+            </div>
+            {% endfor %}
+            
+        </div>
+
+        <a href="{% url 'home' %}" class="back-btn">← Back Home</a>
+    </div>
+
+</body>
+</html>

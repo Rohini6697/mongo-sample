@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Details</title>
+
+    <!-- Fairy Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Sacramento&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{% static 'css/add.css' %}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Add Details</h1>
+        <p>Fill the little fairy form ✦</p>
+
+        <form method="post">
+            {% csrf_token %}
+            <div class="input-group">
+                <label>Name</label>
+                <input type="text" name="name" placeholder="Enter name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Age</label>
+                <input type="number" name="age" placeholder="Enter age" required>
+            </div>
+
+            <button type="submit" class="btn">Save ✨</button>
+        </form>
+    </div>
+
+</body>
+</html>

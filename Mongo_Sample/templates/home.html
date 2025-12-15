@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home | Mongo Sample Project</title>
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Welcome</h1>
+        <p>Choose an action</p>
+
+        <div class="btn-group">
+            <a href="{% url 'add' %}" class="btn add-btn">Add</a>
+            <a href="{% url 'list' %}" class="btn list-btn">Show List</a>
+        </div>
+    </div>
+
+</body>
+</html>
